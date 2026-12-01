@@ -115,6 +115,6 @@ python main.py
 
 This is a **CLI-based project**, so the user interacts with the application through the terminal. The current version does not perform real browser-based URL redirection.
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **Aniket Chakraborty**
