@@ -83,11 +83,7 @@ python-url-shortener/
     └── Project documentation
 ```
 
-## 📥 Clone the Repository
 
-```bash
-git clone https://github.com/aniketchakraborty20072025-wq/url-shortener.git
-cd URL-Shortener
 
 ## ▶️ Run the Project
 
