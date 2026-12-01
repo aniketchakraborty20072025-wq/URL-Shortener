@@ -87,8 +87,7 @@ python-url-shortener/
 
 ```bash
 git clone https://github.com/aniketchakraborty20072025-wq/url-shortener.git
-cd python-url-shortener
-```
+cd URL-Shortener
 
 ## ▶️ Run the Project
 
